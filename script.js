@@ -38,7 +38,7 @@ setInterval(nextSlide, 5000);
 // ============================
 
 // **REPLACE WITH YOUR ACTUAL n8n WEBHOOK URL**
-const N8N_WEBHOOK_URL = 'https://roshnie.app.n8n.cloud/webhook/45806ed7-a17c-4b26-b4e1-f9e71f50cf91/chat';
+const N8N_WEBHOOK_URL = 'https://roshnie.app.n8n.cloud/webhook/771dffbb-9896-41eb-93b3-e4a74d1cc561/chat';
 
 const chatToggleBtn = document.getElementById('chatToggleBtn');
 const chatWindow = document.getElementById('chatWindow');
@@ -226,3 +226,4 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         }
     });
 });
+
